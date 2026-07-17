@@ -16,5 +16,3 @@ Product manager. I build small, sharp tools for AI-assisted work and write about
 ### Elsewhere
 
 [egorsokolov.ru](https://egorsokolov.ru) · [Telegram](https://t.me/neiroset_ne_vinovata)
-
-<!-- ннв· -->
